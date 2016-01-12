@@ -64,7 +64,7 @@ Manually identify matching landmarks in the stitched ELISA and live/dead images 
                           [--annotate ANNOTATE] [--output OUTPUT]
                           stitched_livedead.tif
 
-Example: `python id_singlets.py --cell-size 10 32 --annotate annotated_singlets.jpg 
+Example: `python id_singlets.py --cell-size 10 32 --annotate annotated_singlets.jpg`
 
 Before running id_singlets, you should know
 * the minimum and maximum area (in pixel units) of cells in your live stain; provide this with --cell-size or -s
